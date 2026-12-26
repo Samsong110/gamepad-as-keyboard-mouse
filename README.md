@@ -1,4 +1,12 @@
-# 261103 手柄当键鼠
+# Gamepad as Keyboard & Mouse — 手柄当键鼠
+
+Use an XInput gamepad as a mouse and keyboard on Windows for couch browsing and media control, with cursor effects, voice input, browser panel and autostart helpers. Includes field notes on gyro availability across XInput/DualShock/Switch modes.
+
+**Tech stack:** Python, XInput, Windows APIs
+
+**Quick start:** Windows; double-click `启动.bat` with the gamepad connected.
+
+---
 
 把**山湾 Q34U** 手柄在非游戏场合（躺床上、离屏、看片刷网页）当鼠标键盘用。
 
@@ -359,3 +367,7 @@
 
 - 语音转写链路：`0_项目/261013_口播录音转文字工具/`（按住说话 → 上屏）
 - 工作区运维手册：`2_资源/工具/基础设施运维手册/`
+
+## License
+
+MIT — see [LICENSE](LICENSE).
